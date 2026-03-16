@@ -1,0 +1,29 @@
+name: convex_flutter_cli
+description: CLI for generating type-safe Dart client code from Convex backend schemas, targeting convex_flutter
+version: 0.1.0
+repository: https://github.com/Silfalion/convex_flutter_cli
+issue_tracker: https://github.com/Silfalion/convex_flutter_cli/issues
+topics:
+  - convex
+  - code-generation
+  - cli
+
+environment:
+  sdk: ^3.9.0
+
+executables:
+  convex_flutter_cli: convex_flutter_cli
+
+dependencies:
+  collection: ^1.19.1
+  dart_mappable: ^4.6.0
+  dart_style: ^3.1.1
+  equatable: ^2.0.0
+  path: ^1.9.1
+  recase: ^4.1.0
+  config: ^0.8.0
+  cli_tools: ^0.8.0
+  locked_async: ^0.1.1
+
+dev_dependencies:
+  lints: ^6.0.0
